@@ -1,0 +1,294 @@
+/* 1. Global Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+    background-color: #2D3E33; /* Top Green Background */
+}
+
+/* 2. Navigation */
+.portfolio-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    color: #FDF8E1;
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #FDF8E1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-touch {
+    background: #F9A826;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* 3. Hero Section (Green Part) */
+.hero-wrapper {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.bg-text {
+    position: absolute;
+    font-size: 15vw;
+    font-weight: 900;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(253, 248, 225, 0.2);
+    z-index: 1;
+    letter-spacing: 15px;
+}
+
+.hero-main {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.image-box {
+    width: 300px;
+    height: 400px;
+    border: 10px solid #3d5244;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.intro-box p {
+    color: #FDF8E1;
+    font-size: 14px;
+    max-width: 300px;
+    opacity: 0.8;
+}
+
+/* 4. Scroll Circle (The Joint) */
+.scroll-indicator {
+    position: relative;
+    height: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+}
+
+.scroll-circle {
+    width: 100px;
+    height: 100px;
+    background-color: #F9A826;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #2D3E33;
+    transform: translateY(-50%);
+}
+
+/* 5. Cream Wrapper (Sab kuch iske andar cream background par hoga) */
+.about-section, .skills-container, .experience-section, .portfolio-footer {
+    background-color: #FDF8E1; /* Cream Color */
+    color: #2D3E33;
+    padding: 60px 10%;
+    width: 100%;
+}
+
+.about-section {
+    padding-top: 100px;
+    text-align: left;
+}
+
+.about-content h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1;
+    margin-bottom: 25px;
+    font-family: serif;
+}
+
+/* 6. Skills Grid Fix */
+.skills-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-top: 20px;
+}
+
+.skills-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.skills-column h3 {
+    border-bottom: 2px solid #2D3E33;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tag {
+    border: 1px solid #2D3E33;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* 7. Experience Card Fix */
+.experience-section {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.edu-column {
+    flex: 1;
+    min-width: 300px;
+}
+
+.exp-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: #F9A826;
+    padding: 40px;
+    border-radius: 5px;
+}
+
+.section-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.timeline-item {
+    margin-bottom: 20px;
+}
+
+/* 8. Footer */
+.portfolio-footer {
+    border-top: 1px solid rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer-cta {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-download {
+    background: transparent;
+    border: 2px solid #2D3E33;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #2D3E33;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-hire {
+    background: #2D3E33;
+    border: 2px solid #2D3E33;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #FDF8E1;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-download:hover, .btn-hire:hover {
+    transform: scale(1.05);
+    background: #F9A826;
+    border-color: #F9A826;
+    color: #2D3E33;
+}
+/* Mobile and Tablet Fixes */
+@media (max-width: 768px) {
+    .portfolio-nav {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        display: none; /* Mobile par menu hide kar dete hain ya burger menu banta hai */
+    }
+
+    .bg-text {
+        font-size: 20vw; /* Mobile par text thoda chota */
+        letter-spacing: 5px;
+    }
+
+    .about-content h1 {
+        font-size: 45px; /* Mobile heading size */
+    }
+
+    .image-box {
+        width: 220px; /* Choti screen par choti image */
+        height: 320px;
+    }
+
+    .skills-container, .experience-section, .footer-grid {
+        flex-direction: column; /* Boxes ek doosre ke niche aa jayein */
+        gap: 20px;
+    }
+
+    .scroll-circle {
+        width: 70px;
+        height: 70px;
+        font-size: 10px;
+    }
+}
